@@ -1,0 +1,173 @@
+{
+  "format_version": "1.0",
+  "human_prd": {
+    "document_id": "star-rail-video-skydive",
+    "content_version": "v1.0",
+    "path": "../star-rail-video-skydive.md",
+    "status_ref": "../star-rail-video-skydive.md#doc-status",
+    "sha256": "bb1af3c90806911dd22f0e003057e5c7eb779f3602c7ffd9768790af3f4ac9b1"
+  },
+  "checks": [
+    {
+      "check_id": "CHECK-001",
+      "requirement_refs": [
+        "../star-rail-video-skydive.md#REQ-001"
+      ],
+      "acceptance_refs": [
+        "../star-rail-video-skydive.md#AC-001"
+      ],
+      "inputs": [
+        "P1 本机缓存及分集元数据",
+        "收集请求、仅分析请求及缺片场景"
+      ],
+      "method": [
+        "核查请求分流，按编号复查视频时间与现场目标类型，另查分集不明时的响应"
+      ],
+      "capture": [
+        "分集标识、帧引用和点位清单",
+        "缺片和仅分析时的输入记录"
+      ]
+    },
+    {
+      "check_id": "CHECK-002",
+      "requirement_refs": [
+        "../star-rail-video-skydive.md#REQ-002"
+      ],
+      "acceptance_refs": [
+        "../star-rail-video-skydive.md#AC-002"
+      ],
+      "inputs": [
+        "当前位置及已领取依据",
+        "空置点位截图与另一可达候选"
+      ],
+      "method": [
+        "对照两种已知程度的点位，追查改道前后编号"
+      ],
+      "capture": [
+        "选点依据、起点和目标地标",
+        "改道后记录"
+      ]
+    },
+    {
+      "check_id": "CHECK-003",
+      "requirement_refs": [
+        "../star-rail-video-skydive.md#REQ-003"
+      ],
+      "acceptance_refs": [
+        "../star-rail-video-skydive.md#AC-003"
+      ],
+      "inputs": [
+        "本机窗口观察",
+        "占用、自由探索和无响应场景"
+      ],
+      "method": [
+        "占用时只观察，探索时逐项查看地图、位移和朝向，另以离线回放检查输入失败"
+      ],
+      "capture": [
+        "观察时间与窗口状态",
+        "输入来源、动作前后画面及停点"
+      ]
+    },
+    {
+      "check_id": "CHECK-004",
+      "requirement_refs": [
+        "../star-rail-video-skydive.md#REQ-004"
+      ],
+      "acceptance_refs": [
+        "../star-rail-video-skydive.md#AC-004"
+      ],
+      "inputs": [
+        "现场地图及参考帧",
+        "模拟锁门和全局输入异常"
+      ],
+      "method": [
+        "对照单点失败和输入异常两条记录，核查重试次数与下一目标"
+      ],
+      "capture": [
+        "规划依据、位移和纠偏记录",
+        "受阻原因与停点"
+      ]
+    },
+    {
+      "check_id": "CHECK-005",
+      "requirement_refs": [
+        "../star-rail-video-skydive.md#REQ-005"
+      ],
+      "acceptance_refs": [
+        "../star-rail-video-skydive.md#AC-005"
+      ],
+      "inputs": [
+        "普通战利品与站外引导图提示样本",
+        "初始计数和目标记录"
+      ],
+      "method": [
+        "离线交换交互行顺序并移除目标行，再核对首轮实机的单一交互记录"
+      ],
+      "capture": [
+        "目标编号、交互前画面与计数",
+        "所选交互行和输入次数"
+      ]
+    },
+    {
+      "check_id": "CHECK-006",
+      "requirement_refs": [
+        "../star-rail-video-skydive.md#REQ-006"
+      ],
+      "acceptance_refs": [
+        "../star-rail-video-skydive.md#AC-006"
+      ],
+      "inputs": [
+        "同图同分类计数及奖励画面",
+        "缺奖励、提示保留、计数不变的模拟样本"
+      ],
+      "method": [
+        "正例沿用本轮唯一首箱的实测记录，其他组合用模拟或回放核对，不追加开箱"
+      ],
+      "capture": [
+        "交互前后证据及计数复查",
+        "最终判定、缺口和最后一次输入"
+      ]
+    },
+    {
+      "check_id": "CHECK-007",
+      "requirement_refs": [
+        "../star-rail-video-skydive.md#REQ-007"
+      ],
+      "acceptance_refs": [
+        "../star-rail-video-skydive.md#AC-007"
+      ],
+      "inputs": [
+        "交互后中断的本地记录",
+        "已完成首箱记录",
+        "重新打开的会话和游戏现场"
+      ],
+      "method": [
+        "分别复核新对话和重启恢复流程，比较恢复前后的点位及发送动作次序"
+      ],
+      "capture": [
+        "恢复前后记录、核对结果和首次操作",
+        "未解决项"
+      ]
+    },
+    {
+      "check_id": "CHECK-008",
+      "requirement_refs": [
+        "../star-rail-video-skydive.md#REQ-008"
+      ],
+      "acceptance_refs": [
+        "../star-rail-video-skydive.md#AC-008"
+      ],
+      "inputs": [
+        "27 项与分类计数样例",
+        "缺项、未满及核齐三种组合"
+      ],
+      "method": [
+        "用样例对照汇总与逐点记录，另在全图任务执行后核实实际游戏结果"
+      ],
+      "capture": [
+        "逐号清单与分类计数",
+        "完成结论、缺口及证据来源"
+      ]
+    }
+  ]
+}
